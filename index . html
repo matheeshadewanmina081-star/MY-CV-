@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>W.P. Matheesha Dewanmina - CV</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 700px;
+      margin: 30px auto;
+      padding: 20px;
+      line-height: 1.6;
+      color: #333;
+      background-color: #f9f9f9;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+    }
+    h1, h2 {
+      color: #2c3e50;
+      border-bottom: 2px solid #3498db;
+      padding-bottom: 5px;
+    }
+    .contact-info {
+      margin-bottom: 20px;
+    }
+    .section {
+      margin-bottom: 25px;
+    }
+    ul {
+      padding-left: 20px;
+    }
+  </style>
+</head>
+<body>
+  <h1>W.P. Matheesha Dewanmina</h1>
+  <div class="contact-info">
+    <p><strong>Phone:</strong> 0705642436</p>
+    <p><strong>Email:</strong> matheeshadewanmina081@gmail.com</p>
+    <p><strong>Location:</strong> Walasmulla, Sri Lanka</p>
+  </div>
+
+  <div class="section">
+    <h2>Professional Summary</h2>
+    <p>Aspiring Software Engineer with practical knowledge gained at NIBM campus. Eager to contribute technical skills and grow in software development.</p>
+  </div>
+
+  <div class="section">
+    <h2>Work Experience</h2>
+    <h3>Software Engineer</h3>
+    <p><em>Matheesha Dewanmina, NIBM Campus</em></p>
+    <ul>
+      <li>Gained foundational experience in software development concepts.</li>
+      <li>Involved in practical projects and coursework related to programming.</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2>Education</h2>
+    <p>NIBM Campus</p>
+  </div>
+
+  <div class="section">
+    <h2>Skills</h2>
+    <ul>
+      <li>Software development fundamentals</li>
+      <li>Programming basics</li>
+    </ul>
+  </div>
+</body>
+</html>
